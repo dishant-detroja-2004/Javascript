@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 24px;
+}
+
+.student {
+  max-width: 260px;
+  padding: 12px;
+  border: 1px solid #ccd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
